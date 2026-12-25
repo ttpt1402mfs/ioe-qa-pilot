@@ -1,0 +1,16 @@
+{
+  "ioe-exam-safety-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "browser_.*|.*playwright.*|mcp_ioe-qa-browser_.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./scripts/ioe-safety-guard.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

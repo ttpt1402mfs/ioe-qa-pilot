@@ -1,0 +1,32 @@
+# Dependencies & local runtimes
+node_modules/
+pw-runtime/
+
+# Downloaded binaries, models & archives
+*.exe
+*.dll
+*.bin
+*.zip
+*.tar.gz
+
+# Ephemeral QA artifacts & logs
+tmp/
+tmp_audio/
+tmp_artifacts/
+screenshots/
+*.jsonl
+*.log
+runtime.json
+state.json
+.env
+.env.*
+
+# Audio files (allow only public self-test fixture)
+*.mp3
+*.wav
+*.ogg
+!assets/selftest-hello.wav
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db

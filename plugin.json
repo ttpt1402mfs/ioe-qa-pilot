@@ -1,0 +1,20 @@
+{
+  "name": "ioe-qa-pilot",
+  "displayName": "IOE QA Pilot",
+  "version": "3.1.0",
+  "description": "Lightweight Windows Antigravity Plugin (v3.1) for automated QA/UI/UX testing of IOE practice rounds (8 verified Cocos games) with C1/C2 DPI bridge, auto-updater, Sealed Core vault support, and zero-CPU native audio listening.",
+  "author": {
+    "name": "ttpt1402mfs",
+    "url": "https://github.com/ttpt1402mfs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ttpt1402mfs/ioe-qa-pilot"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Tự kiểm tra kết nối IOE QA",
+    "Chạy kiểm thử IOE từ vòng 1 đến vòng 5 theo nhịp học sinh khá",
+    "Chạy kiểm thử vòng hiện tại, cố tình sai 10% ở câu khó để kiểm tra giao diện báo lỗi"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "ioe-qa-browser": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/playwright-launcher.mjs"
+      ],
+      "timeoutSeconds": 180
+    },
+    "ioe-qa-audio": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/ioe-audio-mcp.mjs"
+      ],
+      "timeoutSeconds": 120
+    }
+  }
+}
