@@ -1,6 +1,6 @@
-# Quy tắc vận hành bắt buộc — IOE QA Pilot (Public Bootstrapper v3.1)
+# Quy tắc vận hành bắt buộc — IOE QA Pilot (Public Bootstrapper v3.2)
 
-Chỉ kiểm thử QA/UI/UX hợp lệ trên tài khoản kiểm thử đã đăng nhập sẵn trong các vòng tự luyện `ioe.vn`.
+Chỉ kiểm thử QA/UI/UX hợp lệ trên tài khoản kiểm thử đã đăng nhập sẵn trong các vòng tự luyện `ioe.vn`. Nếu tab tạm dừng ở trang **`goEdu - OAuth`** (`edu.go.vn/user?...`), chờ **5–10 giây** để hệ thống tự chuyển hướng về `https://ioe.vn/hoc-sinh/tu-luyen` ở trạng thái đã đăng nhập trước khi kết luận mất phiên.
 
 1. **Không F5 / Reload khi đang thi (`exam_active: true`):** Nếu gặp lỗi quyền hoặc `undefined`, chỉ dùng `browser_navigate_back`, chờ 2–3 giây và mở lại (tối đa 3 lần).
 2. **Duy nhất 1 tab `ioe.vn` trên 1 trình duyệt:** Không mở tab mới hay chạy song song Edge và Chrome cho cùng tài khoản.

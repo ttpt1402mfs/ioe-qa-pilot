@@ -1,12 +1,12 @@
 ---
 name: ioe-qa-runner
 description: >-
-  Thin public bootstrapper skill for IOE QA Pilot v3.1 (Sealed Core mode).
+  Thin public bootstrapper skill for IOE QA Pilot v3.2 (Sealed Core mode).
   Runs self-tests and IOE practice-round QA by loading protected playbooks and
   the runtime bridge payload dynamically from the device-bound RAM Vault.
 ---
 
-# IOE QA Runner — Public Bootstrapper (Sealed Core v3.1)
+# IOE QA Runner — Public Bootstrapper (Sealed Core v3.2)
 
 1. **Auto-Update First (`exam_active: false` only):** Run `powershell -ExecutionPolicy Bypass -File scripts/update.ps1 -CheckOnly`; if exit code is `10`, run `powershell -ExecutionPolicy Bypass -File scripts/update.ps1` (preserves `%LOCALAPPDATA%\ioe-qa-pilot\`).
 2. **Load Protected Playbooks from RAM Vault:** Never hardcode or guess game mechanics. Call MCP tool `ioe_get_playbook({ topic: "games" })` and `ioe_get_playbook({ topic: "pacing" })` from `ioe-qa-audio` at session start.
